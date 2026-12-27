@@ -1,0 +1,24 @@
+# Hola, soy Gustavo 👋
+
+Desarrollador front-end con Angular, en Barcelona. Llevo proyectos de la idea a producción, y me gusta pensar cada pantalla desde quien la va a usar.
+
+## En producción
+
+**[nandovivas.com](https://nandovivas.com)** · Portfolio y tienda online del artista Nando Vivas, con pagos reales y un panel para que gestione él mismo sus productos, pedidos y envíos.
+Angular 18 · Firebase · Stripe · [Ver el código](https://github.com/GusFDLPBarcelona/nandovivas)
+
+**[tangoneta.com](https://tangoneta.com)** · Web publicada, con su propio panel de gestión.
+Angular 21 · Firebase
+
+## Con qué trabajo
+
+- **Front-end:** Angular, TypeScript, RxJS, HTML y CSS
+- **Back-end y datos:** Firebase (Firestore, Cloud Functions), Node.js con Express, MySQL
+- **Pagos:** Stripe
+- **Forma de trabajar:** tests, Git y Claude Code. Discutimos cada solución, y la decisión es mía.
+
+## Cómo he llegado hasta aquí
+
+Empecé la web de Nando tres veces y una barra de navegación casi me hace dejarlo. [Aquí cuento la historia](https://github.com/GusFDLPBarcelona/nandovivas/blob/main/docs/historia.md).
+
+Busco equipo, en remoto o híbrido desde Barcelona. Me encuentras en [LinkedIn](https://www.linkedin.com/in/gustavo-mujica-88a55031a).
