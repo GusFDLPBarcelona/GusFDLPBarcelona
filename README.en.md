@@ -7,7 +7,7 @@ Front-end developer working with Angular, based in Barcelona. I take projects fr
 ## In production
 
 **[nandovivas.com](https://nandovivas.com)** · Portfolio and online shop for the artist Nando Vivas, with real payments and an admin panel where he manages his own products, orders and shipping.
-Angular 18 · Firebase · Stripe · [See the code](https://github.com/GusFDLPBarcelona/nandovivas/blob/main/README.en.md)
+Angular 18 · Firebase · Stripe · [See how it works](https://github.com/GusFDLPBarcelona/nandovivas/blob/main/docs/README.en.md) · [See the code](https://github.com/GusFDLPBarcelona/nandovivas/blob/main/README.en.md)
 
 **[tangoneta.com](https://tangoneta.com)** · Live website with its own admin panel.
 Angular 21 · Firebase
