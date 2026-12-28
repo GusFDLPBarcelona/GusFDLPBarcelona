@@ -15,7 +15,7 @@ Angular 21 · Firebase
 - **Front-end:** Angular, TypeScript, RxJS, HTML y CSS
 - **Back-end y datos:** Firebase (Firestore, Cloud Functions), Node.js con Express, MySQL
 - **Pagos:** Stripe
-- **Forma de trabajar:** tests, Git y Claude Code como herramienta diaria. Reviso y entiendo lo que publico.
+- **Forma de trabajar:** primero el mapa, después el código. Con tests, Git y Claude Code.
 
 ## Cómo he llegado hasta aquí
 
