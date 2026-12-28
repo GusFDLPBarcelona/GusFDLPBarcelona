@@ -1,3 +1,5 @@
+**Castellano** · [English](https://github.com/GusFDLPBarcelona/GusFDLPBarcelona/blob/main/README.en.md)
+
 # Hola, soy Gustavo 👋
 
 Desarrollador front-end con Angular, en Barcelona. Llevo proyectos de la idea a producción, y me gusta pensar cada pantalla desde quien la va a usar.

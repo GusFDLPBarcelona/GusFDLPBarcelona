@@ -1,0 +1,26 @@
+[Castellano](https://github.com/GusFDLPBarcelona/GusFDLPBarcelona/blob/main/README.md) · **English**
+
+# Hi, I'm Gustavo 👋
+
+Front-end developer working with Angular, based in Barcelona. I take projects from idea to production, and I like to think through every screen from the point of view of the person who will use it.
+
+## In production
+
+**[nandovivas.com](https://nandovivas.com)** · Portfolio and online shop for the artist Nando Vivas, with real payments and an admin panel where he manages his own products, orders and shipping.
+Angular 18 · Firebase · Stripe · [See the code](https://github.com/GusFDLPBarcelona/nandovivas/blob/main/README.en.md)
+
+**[tangoneta.com](https://tangoneta.com)** · Live website with its own admin panel.
+Angular 21 · Firebase
+
+## What I work with
+
+- **Front end:** Angular, TypeScript, RxJS, HTML and CSS
+- **Back end and data:** Firebase (Firestore, Cloud Functions), Node.js with Express, MySQL
+- **Payments:** Stripe
+- **How I work:** first the map, then the code. With tests, Git and Claude Code.
+
+## How I got here
+
+I started Nando's website three times, and a navigation bar almost made me give up. [I tell the story here](https://github.com/GusFDLPBarcelona/nandovivas/blob/main/docs/historia.md) (in Spanish).
+
+I'm looking for a team to join, remote or hybrid from Barcelona. You can find me on [LinkedIn](https://www.linkedin.com/in/gustavo-mujica-88a55031a).
