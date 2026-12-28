@@ -23,4 +23,4 @@ Angular 21 · Firebase
 
 I started Nando's website three times, and a navigation bar almost made me give up. [I tell the story here](https://github.com/GusFDLPBarcelona/nandovivas/blob/main/docs/historia.md) (in Spanish).
 
-I'm looking for a team to join, remote or hybrid from Barcelona. You can find me on [LinkedIn](https://www.linkedin.com/in/gustavo-mujica-88a55031a).
+I'm looking for a team to join, remote or hybrid from Barcelona. You can find me on [LinkedIn](https://www.linkedin.com/in/gustavo-edgar-jacinto-mujica).

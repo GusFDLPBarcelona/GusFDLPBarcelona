@@ -23,4 +23,4 @@ Angular 21 · Firebase
 
 Empecé la web de Nando tres veces y una barra de navegación casi me hace dejarlo. [Aquí cuento la historia](https://github.com/GusFDLPBarcelona/nandovivas/blob/main/docs/historia.md).
 
-Busco equipo, en remoto o híbrido desde Barcelona. Me encuentras en [LinkedIn](https://www.linkedin.com/in/gustavo-mujica-88a55031a).
+Busco equipo, en remoto o híbrido desde Barcelona. Me encuentras en [LinkedIn](https://www.linkedin.com/in/gustavo-edgar-jacinto-mujica).
