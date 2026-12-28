@@ -60,10 +60,11 @@ El panel está en castellano y en italiano, porque lo usan personas de los dos p
 
 ## Cómo funciona por dentro
 
-- **Los tres idiomas viven en un mismo documento.** Se guardan a la vez, así que ninguno se queda atrás sin que se note.
-- **Cada inscripción se confirma sola.** Una función del servidor envía dos correos: uno a quien se apunta, en el idioma en que leyó la web, y otro a la organización. Si el de confirmación no sale, el panel lo señala en esa solicitud.
-- **Cualquiera puede inscribirse, pero nadie de fuera puede leer las inscripciones.** Lo deciden las reglas de la base de datos, no la pantalla. También comprueban cada campo antes de aceptarlo.
-- **Tener cuenta no basta para entrar.** Hay que estar en la lista de administradoras, y esa lista no se puede cambiar desde la web.
+- **Una inscripción no se pierde si falla el correo.** Primero se guarda y después se envía la confirmación, en el idioma en que se leyó la web. Si no sale, el panel lo señala.
+- **Cualquiera puede inscribirse, pero nadie de fuera puede leer las inscripciones.** Lo deciden las reglas de la base de datos, que también comprueban los datos antes de aceptarlos.
+- **Tener cuenta no basta para entrar en el panel.** Hay que estar en la lista de administradoras, y esa lista no se puede cambiar desde la web.
+- **Los textos no se quedan en blanco si falla la base de datos.** La web muestra los que lleva incluidos.
+- **Dos personas pueden escribir notas a la vez sin pisarse.** Cada nota se guarda por separado.
 - **Quien solo visita la web no descarga el panel.** Su código se carga únicamente al entrar en él.
 
 ---

@@ -60,10 +60,11 @@ The panel can be switched between Spanish and Italian from the very first screen
 
 ## How it works inside
 
-- **All three languages live in one document.** They are saved together, so none of them can fall behind unnoticed.
-- **Every registration is confirmed automatically.** A server function sends two emails: one to the person registering, in the language they read the site in, and one to the organisers. If the confirmation fails, the panel flags it on that request.
-- **Anyone can register, but nobody outside can read the registrations.** That is decided by the database rules, not by the screen. They also check every field before accepting it.
-- **Having an account is not enough to get in.** You have to be on the administrators list, and that list cannot be changed from the website.
+- **A registration is not lost if the email fails.** It is saved first, and then the confirmation is sent, in the language the person read the site in. If it does not go out, the panel flags it.
+- **Anyone can register, but nobody outside can read the registrations.** That is decided by the database rules, which also check the data before accepting it.
+- **Having an account is not enough to get into the panel.** You have to be on the administrators list, and that list cannot be changed from the website.
+- **The texts do not go blank if the database fails.** The site shows the ones it ships with.
+- **Two people can write notes at the same time without overwriting each other.** Each note is saved separately.
 - **People who only visit the site never download the panel.** Its code is loaded only when someone opens it.
 
 ---
