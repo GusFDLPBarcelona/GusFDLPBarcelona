@@ -2,7 +2,7 @@
 
 # Hi, I'm Gustavo 👋
 
-Front-end developer working with Angular, based in Barcelona. I take projects from idea to production, and I like to think through every screen from the point of view of the person who will use it.
+Front-end developer working with Angular, based in Barcelona. I take projects from idea to production, and I like to think through every screen from the point of view of the person who will use it. I am strict about the details in code that seem minor, because they are often the ones that lose sales or frustrate customers. I like to have all the context at hand and see the whole picture at all times, so I can get to the right solution sooner.
 
 ## In production
 
