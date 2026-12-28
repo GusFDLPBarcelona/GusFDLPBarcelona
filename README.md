@@ -10,7 +10,7 @@ Desarrollador front-end con Angular, en Barcelona. Llevo proyectos de la idea a 
 Angular 18 · Firebase · Stripe · [Ver cómo funciona](https://github.com/GusFDLPBarcelona/nandovivas/blob/main/docs/README.md) · [Ver el código](https://github.com/GusFDLPBarcelona/nandovivas)
 
 **[tangoneta.com](https://tangoneta.com)** · Web publicada, con su propio panel de gestión.
-Angular 21 · Firebase
+Angular 21 · Firebase · [Ver cómo funciona](https://github.com/GusFDLPBarcelona/GusFDLPBarcelona/blob/main/tangoneta/README.md)
 
 ## Con qué trabajo
 

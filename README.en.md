@@ -10,7 +10,7 @@ Front-end developer working with Angular, based in Barcelona. I take projects fr
 Angular 18 · Firebase · Stripe · [See how it works](https://github.com/GusFDLPBarcelona/nandovivas/blob/main/docs/README.en.md) · [See the code](https://github.com/GusFDLPBarcelona/nandovivas/blob/main/README.en.md)
 
 **[tangoneta.com](https://tangoneta.com)** · Live website with its own admin panel.
-Angular 21 · Firebase
+Angular 21 · Firebase · [See how it works](https://github.com/GusFDLPBarcelona/GusFDLPBarcelona/blob/main/tangoneta/README.en.md)
 
 ## What I work with
 
