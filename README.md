@@ -2,7 +2,7 @@
 
 # Hola, soy Gustavo 👋
 
-Desarrollador front-end con Angular, en Barcelona. Llevo proyectos de la idea a producción, y me gusta pensar cada pantalla desde quien la va a usar.
+Desarrollador front-end con Angular, en Barcelona. Llevo proyectos de la idea a producción, y me gusta pensar cada pantalla desde quien la va a usar. Soy estricto con los detalles aparentemente secundarios en código porque suelen ser los que no hacen perder ventas o frustrar clientes. Me gusta tener todo el contexto a mano, ver la foto completa en todo momento para llegar más rápido a las soluciones que se necesitan. 
 
 ## En producción
 
